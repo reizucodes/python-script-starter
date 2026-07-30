@@ -44,6 +44,22 @@ python-script-starter/
 
 Credential fields are read directly from the creds file; the starter does not pre-validate them, so a missing field surfaces as a `KeyError` when it is used.
 
+## Requirements
+
+The starter targets Python 3.9 or newer. 3.9 is the floor for two reasons:
+
+- The code uses modern type-hint syntax (`dict[...]`, `X | None`) kept 3.9-compatible via `from __future__ import annotations`.
+- `mysql-connector-python` 9.x requires Python 3.9+.
+
+Any Python 3.9+ interpreter works. Optionally, you can use pyenv to manage or pin the version:
+
+```bash
+pyenv install 3.9
+pyenv local 3.9
+```
+
+`pyenv local` writes a `.python-version` file that pins the version for this project folder (it travels with the repo). Alternatively, `pyenv shell 3.9` sets the version for only the current terminal session, which is useful for a quick one-off but is not persisted.
+
 ## Setup
 
 1. Create `creds/db_creds.json` from `creds/db_creds.example.json`.
