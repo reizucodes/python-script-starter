@@ -1,0 +1,16 @@
+{
+  "PH": {
+    "ssh_server_ip": "ec2-public-ip",
+    "ssh_server_port": 22,
+    "ssh_username": "ubuntu",
+    "ssh_pkey": "creds/pemFile.pem",
+    "ssh_remote_bind_ip": "database.cluster-xxxxx.ap-southeast-1.rds.amazonaws.com",
+    "ssh_remote_bind_port": 3306,
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "db_user",
+    "password": "db_password",
+    "database": "tenantPH",
+    "use_ssh_tunnel": true
+  }
+}

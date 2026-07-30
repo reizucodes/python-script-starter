@@ -1,0 +1,5 @@
+mysql-connector-python>=9,<10
+
+# Optional: add only when your script actually uses an SSH tunnel.
+sshtunnel>=0.4,<0.5
+paramiko>=3.4,<4

@@ -1,0 +1,16 @@
+# Credentials — never commit real secrets
+creds/db_creds.json
+creds/*.pem
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Runtime artifacts
+logs/*
+output/*
+!logs/.gitkeep
+!output/.gitkeep

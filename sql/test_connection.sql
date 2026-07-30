@@ -1,0 +1,1 @@
+SELECT VERSION() AS database_version;
